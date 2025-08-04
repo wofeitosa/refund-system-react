@@ -1,25 +1,32 @@
-import React from 'react';
-import logo from './logo.svg';
+import React, { useState } from 'react';
+import { Expense } from './types';
+import { ExpenseForm } from './components/ExpenseForm';
+import { ExpenseList } from './components/ExpenseList';
 import './App.css';
 
 function App() {
+  const [expenses, setExpenses] = useState<Expense[]>([]);
+
+  const handleAddExpense = (newExpense: Expense) => {
+    setExpenses(prev => [...prev, newExpense]);
+  };
+
+  const handleRemoveExpense = (id: number) => {
+    setExpenses(prev => prev.filter(expense => expense.id !== id));
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <main>
+      <img src="/img/logo.svg" alt="Convert logo" className="logo" />
+
+      <section>
+        <ExpenseForm onAddExpense={handleAddExpense} />
+        <ExpenseList 
+          expenses={expenses} 
+          onRemoveExpense={handleRemoveExpense} 
+        />
+      </section>
+    </main>
   );
 }
 

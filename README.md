@@ -1,46 +1,123 @@
-# Getting Started with Create React App
+# Sistema de Reembolso - React + TypeScript
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Este projeto é uma versão React com TypeScript do sistema de reembolso original, mantendo toda a funcionalidade e design do projeto original.
 
-## Available Scripts
+## 🚀 Funcionalidades
 
-In the project directory, you can run:
+- **Formulário de Despesas**: Adicionar novas despesas com nome, categoria e valor
+- **Categorias**: Alimentação, Hospedagem, Serviços, Transporte, Outros
+- **Formatação de Moeda**: Formatação automática em Real Brasileiro (R$)
+- **Lista de Despesas**: Exibir todas as despesas adicionadas com ícones
+- **Cálculo de Total**: Soma automática de todas as despesas
+- **Remoção de Itens**: Deletar despesas individuais
+- **Design Responsivo**: Funciona em desktop e mobile
 
-### `npm start`
+## 🛠️ Tecnologias Utilizadas
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- **React 19.1.1**: Biblioteca JavaScript para interfaces
+- **TypeScript 4.9.5**: Tipagem estática para JavaScript
+- **CSS Modules**: Estilos modulares e organizados
+- **HTML5**: Estrutura semântica
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 📁 Estrutura do Projeto
 
-### `npm test`
+```
+refund-system-react/
+├── public/
+│   ├── img/                    # Ícones SVG
+│   │   ├── logo.svg
+│   │   ├── food.svg
+│   │   ├── accommodation.svg
+│   │   ├── services.svg
+│   │   ├── transport.svg
+│   │   ├── others.svg
+│   │   ├── remove.svg
+│   │   └── chevron-down.svg
+│   └── index.html
+├── src/
+│   ├── components/             # Componentes React
+│   │   ├── ExpenseForm.tsx     # Formulário de despesas
+│   │   ├── ExpenseForm.css     # Estilos do formulário
+│   │   ├── ExpenseList.tsx     # Lista de despesas
+│   │   └── ExpenseList.css     # Estilos da lista
+│   ├── types/                  # Definições TypeScript
+│   │   └── index.ts
+│   ├── utils/                  # Utilitários
+│   │   └── currency.ts         # Formatação de moeda
+│   ├── data/                   # Dados estáticos
+│   │   └── categories.ts       # Categorias de despesas
+│   ├── App.tsx                 # Componente principal
+│   ├── App.css                 # Estilos principais
+│   └── index.tsx               # Ponto de entrada
+└── package.json
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 Como Executar
 
-### `npm run build`
+1. **Instalar dependências**:
+   ```bash
+   npm install
+   ```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+2. **Executar em modo de desenvolvimento**:
+   ```bash
+   npm start
+   ```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+3. **Abrir no navegador**:
+   O projeto será aberto automaticamente em `http://localhost:3000`
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📦 Scripts Disponíveis
 
-### `npm run eject`
+- `npm start`: Executa o projeto em modo de desenvolvimento
+- `npm build`: Cria a versão de produção
+- `npm test`: Executa os testes
+- `npm eject`: Ejeta a configuração do Create React App
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## 🎨 Componentes
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### ExpenseForm
+- Gerencia o formulário de adição de despesas
+- Formatação automática de valores monetários
+- Validação de campos obrigatórios
+- Limpeza automática do formulário após envio
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+### ExpenseList
+- Exibe a lista de despesas adicionadas
+- Cálculo automático do total
+- Funcionalidade de remoção de itens
+- Ícones dinâmicos baseados na categoria
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+## 🔧 Melhorias Implementadas
 
-## Learn More
+1. **TypeScript**: Tipagem estática para maior segurança
+2. **Componentização**: Código organizado em componentes reutilizáveis
+3. **Hooks**: Uso de useState para gerenciamento de estado
+4. **Utilitários**: Funções separadas para formatação de moeda
+5. **Tipos**: Interfaces TypeScript bem definidas
+6. **Estrutura**: Organização clara de pastas e arquivos
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🎯 Funcionalidades Mantidas
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- ✅ Formatação de moeda brasileira
+- ✅ Validação de formulário
+- ✅ Adição e remoção de despesas
+- ✅ Cálculo automático de total
+- ✅ Design responsivo
+- ✅ Ícones por categoria
+- ✅ Interface idêntica ao projeto original
+
+## 📱 Responsividade
+
+O projeto mantém a responsividade do original:
+- **Desktop**: Layout em duas colunas
+- **Tablet**: Layout adaptativo
+- **Mobile**: Layout em coluna única
+
+## 🔄 Migração do Projeto Original
+
+Este projeto foi migrado do HTML/CSS/JavaScript vanilla para React + TypeScript, mantendo:
+- Design visual idêntico
+- Funcionalidades completas
+- Performance otimizada
+- Código mais organizado e manutenível

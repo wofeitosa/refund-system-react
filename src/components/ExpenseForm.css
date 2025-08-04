@@ -1,0 +1,110 @@
+.expense-form {
+  background-color: #f9fbfa;
+  border-radius: 1rem;
+  padding: 2.5rem;
+  max-width: 462px;
+  display: flex;
+  flex-direction: column;
+}
+
+.expense-form h1 {
+  font-size: 1.25rem;
+}
+
+.expense-form p {
+  font-size: 0.87rem;
+  color: #4d5c57;
+  margin: 0.75rem 0 2.5rem;
+}
+
+.expense-form fieldset {
+  border: none;
+  display: flex;
+}
+
+.expense-form fieldset legend {
+  text-transform: uppercase;
+  font-size: 0.62rem;
+  color: #4d5c57;
+  margin-bottom: 0.5rem;
+}
+
+.expense-form fieldset:focus-within legend {
+  color: #1249d6;
+  font-weight: 700;
+}
+
+.expense-form input,
+.expense-form select {
+  flex: 1;
+  height: 3rem;
+  border-radius: 0.5rem;
+  border: 1px solid #cdd5d2;
+  padding: 0 1rem;
+  font-size: 0.87rem;
+  color: #1f2523;
+  background-color: transparent;
+  outline: none;
+}
+
+.expense-form select {
+  appearance: none;
+  background-image: url(../../public/img/chevron-down.svg);
+  background-repeat: no-repeat;
+  background-position: right 0.7rem top 50%;
+  background-size: 1.25rem auto;
+}
+
+.expense-form input::placeholder,
+.expense-form select:invalid {
+  color: #4d5c57;
+}
+
+.expense-form input:focus,
+.expense-form select:focus {
+  border: 1.5px solid #1249d6;
+}
+
+.expense-form .inputs-row {
+  display: flex;
+  flex: 1;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.expense-form .inputs-row fieldset:first-child {
+  flex: 1;
+}
+
+.expense-form .inputs-row fieldset:last-child input {
+  max-width: 154px;
+}
+
+.expense-form button {
+  height: 3rem;
+  border-radius: 0.5rem;
+  border: none;
+  font-size: 0.87rem;
+  color: #ffffff;
+  background-color: #1249d6;
+  font-weight: 700;
+  padding: 1rem 1.25rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 2rem;
+}
+
+.expense-form button:hover {
+  background-color: #4a7de8;
+}
+
+@media (max-width: 620px) {
+  .expense-form .inputs-row {
+    flex-direction: column;
+  }
+
+  .expense-form .inputs-row fieldset:last-child input {
+    max-width: auto;
+    min-width: 100%;
+  }
+} 
